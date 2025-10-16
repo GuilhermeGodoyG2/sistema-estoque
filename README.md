@@ -1,6 +1,27 @@
 # Sistema de Gestão de Estoque 📦
 
-Um sistema completo de gestão de estoque desenvolvido com FastAPI (backend) e React (frontend), utilizando MongoDB como banco de dados.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Node.js 16+](https://img.shields.io/badge/node.js-16+-green.svg)](https://nodejs.org/)
+[![React 19](https://img.shields.io/badge/react-19-61dafb.svg)](https://reactjs.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.110.1-009688.svg)](https://fastapi.tiangolo.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-4.4+-47A248.svg)](https://www.mongodb.com/)
+
+---
+
+<div align="center">
+
+# 🏪 Sistema de Gestão de Estoque
+
+**Um sistema completo e moderno para gestão de produtos, vendas e controle de estoque**
+
+[📋 Funcionalidades](#-funcionalidades) •
+[🚀 Tecnologias](#️-tecnologias-utilizadas) •
+[📦 Instalação](#-instalação-e-configuração) •
+[📚 API](#-api-documentation) •
+[🤝 Contribuir](#-contribuição)
+
+</div>
 
 ## 🚀 Funcionalidades
 
@@ -173,10 +194,118 @@ ENABLE_HEALTH_CHECK=false
 
 Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
 
+## 🚀 Deploy
+
+### Opção 1: Docker (Recomendado)
+
+```bash
+# Build das imagens
+docker-compose build
+
+# Subir os serviços
+docker-compose up -d
+
+# Ver logs
+docker-compose logs -f
+```
+
+### Opção 2: Railway
+
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app)
+
+1. Conecte seu repositório GitHub
+2. Configure as variáveis de ambiente:
+   - `MONGO_URL`: URL do MongoDB
+   - `DB_NAME`: nome do banco de dados
+3. Deploy automático!
+
+### Opção 3: Render
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com)
+
+### Opção 4: Vercel + Heroku
+
+- **Frontend**: Vercel (automático com GitHub)
+- **Backend**: Heroku com MongoDB Atlas
+
+## 🔧 Desenvolvimento
+
+### Scripts Úteis
+
+```bash
+# Backend
+cd backend
+python -m pytest          # Rodar testes
+python -m black .         # Formatação
+python -m mypy .          # Type checking
+
+# Frontend
+cd frontend
+npm run test              # Rodar testes
+npm run build             # Build de produção
+```
+
+## 📈 Roadmap
+
+- [ ] Sistema de autenticação e autorização
+- [ ] Relatórios avançados (PDF/Excel)
+- [ ] API de integração com sistemas externos
+- [ ] Aplicativo mobile (React Native)
+- [ ] Notificações push
+- [ ] Backup automático
+- [ ] Multi-tenant (múltiplas empresas)
+
+## 🤝 Como Contribuir
+
+1. Fork o projeto 🍴
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request 🎉
+
+### Padrões de Commit
+
+```
+feat: adicionar nova funcionalidade
+fix: correção de bug
+docs: alteração na documentação
+style: formatação de código
+refactor: refatoração de código
+test: adicionar testes
+chore: tarefas de manutenção
+```
+
 ## 📞 Suporte
 
-Para dúvidas ou sugestões, abra uma issue no GitHub.
+Para dúvidas ou sugestões:
+
+- 📧 **Email**: [seu-email@exemplo.com]
+- 💬 **Issues**: [GitHub Issues](https://github.com/seu-usuario/sistema-estoque/issues)
+- 📖 **Wiki**: [Documentação adicional](https://github.com/seu-usuario/sistema-estoque/wiki)
+
+## 👥 Autores
+
+- **Seu Nome** - *Desenvolvedor Principal* - [GitHub](https://github.com/seu-usuario)
+
+## 🙏 Agradecimentos
+
+- FastAPI pela documentação automática incrível
+- React pela biblioteca mais usada do mundo
+- MongoDB pela flexibilidade NoSQL
+- Comunidade open source pelo suporte constante
 
 ---
 
-Desenvolvido com ❤️ usando FastAPI e React
+<div align="center">
+
+**⭐ Se este projeto foi útil para você, deixe uma estrela!**
+
+[![Star History Chart](https://api.star-history.com/svg?repos=seu-usuario/sistema-estoque&type=Date)](https://star-history.com/#seu-usuario/sistema-estoque&Date)
+
+---
+
+**Desenvolvido com ❤️ usando FastAPI e React**
+
+*Made by [Seu Nome](https://github.com/seu-usuario) - Infinity School © 2025*
+
+</div>
