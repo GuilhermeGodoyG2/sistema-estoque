@@ -285,7 +285,7 @@ Para dúvidas ou sugestões:
 
 ## 👥 Autores
 
-- **Seu Nome** - *Desenvolvedor Principal* - [GitHub](https://github.com/seu-usuario)
+- **Guilherme Godoy** - *Desenvolvedor Principal* - [GitHub](https://github.com/seu-usuario)
 
 ## 🙏 Agradecimentos
 
@@ -306,6 +306,6 @@ Para dúvidas ou sugestões:
 
 **Desenvolvido com ❤️ usando FastAPI e React**
 
-*Made by [Seu Nome](https://github.com/seu-usuario) - Infinity School © 2025*
+*Made by [Guilherme Godoy](https://github.com/seu-usuario) - Infinity School © 2025*
 
 </div>
